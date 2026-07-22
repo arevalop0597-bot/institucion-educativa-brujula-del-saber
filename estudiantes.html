@@ -3,9 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Institución Educativa Brújula del Saber</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <header>
+        <div class="logo-container">
+            <img class="imagen-logo1" src="img/logo_o.png" alt="Logo Colegio">
+            <img class="nombre-colegio" src="img/nombre_oo.png" alt="Nombre Colegio">
+        </div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="submenu-container">
+                    <a href="nosotros.html">Nosotros &#9662;</a>
+                    <ul class="submenu">
+                        <li><a href="nosotros.html#historia">Historia</a></li>
+                        <li><a href="nosotros.html#mision">Misión</a></li>
+                        <li><a href="nosotros.html#vision">Visión</a></li>
+                        <li><a href="nosotros.html#perfil">Perfil</a></li>
+                        <li><a href="nosotros.html#instalaciones">Instalaciones</a></li>
+                    </ul>
+                </li>
+                <li class="submenu-container">
+                    <a href="programa_academico.html">Programas Académicos &#9662;</a>
+                    <ul class="submenu">
+                        <li><a href="programa_academico_preescolar.html">Preescolar</a></li>
+                        <li><a href="programa_academico_primaria.html">Primaria</a></li>
+                        <li><a href="programa_academico_bachillerato.html">Bachillerato</a></li>
+                    </ul>
+                </li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
     
 </body>
+<main style="max-width: 300px; margin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; font-family: Arial, sans-serif;">
+        
+        <h2 style="text-align: center;">Portal de Estudiantes</h2>
+        
+        <!-- Formulario de ingreso -->
+        <form>
+            <!-- Campo para el Código o Correo -->
+            <div style="margin-bottom: 15px;">
+                <label for="codigo" style="display: block; margin-bottom: 5px;">Código de Estudiante:</label>
+                <input type="text" id="codigo" name="codigo" placeholder="Ej. 20261012" required style="width: 100%; padding: 8px; box-sizing: border-box;">
+            </div>
+
+            <!-- Campo para la Contraseña -->
+            <div style="margin-bottom: 15px;">
+                <label for="password" style="display: block; margin-bottom: 5px;">Contraseña:</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required style="width: 100%; padding: 8px; box-sizing: border-box;">
+            </div>
+
+            <!-- Botón de Ingreso -->
+            <button type="submit" style="width: 100%; padding: 10px; background-color: #007BFF; color: white; border: none; border-radius: 4px; cursor: pointer;">
+                Ingresar al Portal
+            </button>
+        </form>
+
+        <!-- Enlaces de ayuda -->
+        <p style="font-size: 12px; text-align: center; margin-top: 15px;">
+            <a href="#">¿Olvidaste tu contraseña?</a>
+        </p>
+
+    </main>
 </html>
